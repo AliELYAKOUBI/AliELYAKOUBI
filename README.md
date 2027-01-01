@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner (Gradient Wave) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f4c75,100:00b4d8&height=180&section=header&text=Ali%20Elyakoubi&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=CS%20Student%20@%20EMSI%20Marrakech%20%7C%20Automation%20%26%20Web%20Developer&descSize=16&descAlignY=62&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f4c75,100:00b4d8&height=180&section=header&text=Ali%20Elyakoubi&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=CS%20Student%20-%20EMSI%20Marrakech&descSize=18&descAlignY=62" width="100%" />
 
 <!-- Animated Typing Subtitle -->
 <a href="https://github.com/AliELYAKOUBI">

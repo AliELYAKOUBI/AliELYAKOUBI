@@ -83,10 +83,11 @@ I'm **Ali Elyakoubi**, based in **Marrakech, Morocco** — a 3rd-year Computer E
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=AliELYAKOUBI&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00b4d8&icon_color=00b4d8" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliELYAKOUBI&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00b4d8" alt="Top Languages" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=AliELYAKOUBI&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00b4d8&icon_color=00b4d8" alt="GitHub Stats" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AliELYAKOUBI&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00b4d8" alt="Top Languages" />
 
 </div>
+
 
 ---
 
